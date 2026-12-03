@@ -15,9 +15,9 @@ Stop at every gate and wait for the user's answer. The gates exist because each 
 
 | Step | You deliver | Then wait for |
 |---|---|---|
-| 1 | 10+ title ideas in two sections | the user's pick |
-| 2 | length menu: 1, 3, 5, 10, 12 minutes, then pace: Fast, Standard or Calm | the user's picks |
-| 3 | the script + word count + sources | approval |
+| 1 | 10+ title ideas in two sections (filtered to Money/Business/Power in TikTok Mode) | the user's pick |
+| 2 | platform mode (**TikTok** vs **YouTube**), length menu (**60–90s TikTok**, 1, 3, 5, 10, 12 minutes), aspect ratio (9:16 or 16:9), then pace: Fast, Standard or Calm | the user's picks |
+| 3 | the script + word count + sources (+ pinned comment question in TikTok Mode) | approval |
 | 4 | request for the voice-over file | the upload |
 | 5a | character sheet image | approval |
 | 5b | visual beat table + storyboard stills | approval |
@@ -55,11 +55,17 @@ The user's seed titles are the foundation. Learn the patterns, then widen the to
 
 Title rules: 5 to 10 words, one concrete named subject, one superlative or contradiction, no colon, no question mark, nothing the script cannot honestly pay off. End by asking the user to pick a number or give their own topic.
 
-## Step 2 - Length, pace, and aspect ratio
+**TikTok Mode topic filter:** When the user specifies **TikTok Mode**, focus both Section A (In the news, within 24h–14 days) and Section B (Evergreen) on the core niche **"Money, Business, Power & Psychological Twists"** (70% Core: financial collapses/scandals, genius deals/business models, power-history twists; 30% Expansion: POV / everyday money systems). Avoid off-niche topics (cursed buildings, random crime unrelated to money/power) unless explicitly requested.
 
-Offer exactly: **1 minute, 3 minutes, 5 minutes, 10 minutes, 12 minutes.** Narration runs about 165 words per minute, so the budgets are 165 / 500 / 825 / 1,650 / 2,000 words (within 5 percent).
+## Step 2 - Platform mode, length, pace, and aspect ratio
 
-**Also ask the aspect ratio** if not already specified: **16:9** (1920x1080, default for YouTube) or **9:16** (1080x1920, native vertical layout for Shorts / TikTok / Reels).
+**First confirm Platform Mode** if not already specified:
+- **TikTok Mode (`9:16`, Viral + Value):** Default length **60–90 seconds** (~190–240 words), Fast pace, compact kinetic subtitles with highlight-text emphasis, mechanism decode + 1-sentence practical takeaway + pinned-comment hook.
+- **YouTube Documentary Mode (`16:9` default, or `9:16` 3-min Shorts):** Classic documentary rules (no running subtitles, open documentary ending, broad topic range).
+
+Offer lengths: **60–90 seconds (TikTok sweet spot), 1 minute, 3 minutes, 5 minutes, 10 minutes, 12 minutes.** Narration runs about 165 words per minute in YouTube Mode (165 / 500 / 825 / 1,650 / 2,000 words within 5 percent) and brisk **170–185 words per minute** in TikTok 60–90s Mode (~190–240 words).
+
+**Also confirm the aspect ratio** if not already specified: **16:9** (1920x1080, default for YouTube) or **9:16** (1080x1920, native vertical layout for TikTok / Shorts / Reels).
 
 **Then ask the pace.** Offer three, and use **Fast** when the user does not choose; the user found a fully floating camera smooth but too slow.
 
@@ -89,7 +95,17 @@ Every date, figure, name and quote must come from a source found this session. K
 7. **"We've seen this exact move before."** One to three short historical parallels, each with a date and an outcome.
 8. **The wallet turn.** Show how the story reaches the viewer's own money, job or phone.
 9. **Both sides, then the trap.** Give the optimists their real case with names and figures. Then reframe: "The numbers will be great. That's the trap."
-10. **Close on the opening image.** Return to the first scene or the hero object, say what is still unknown, and end on an open stake or a short real quote. No summary, no moral, no "subscribe".
+10. **Close on the opening image.** Return to the first scene or the hero object, say what is still unknown, and end on an open stake or a short real quote. In **YouTube Mode**: no summary, no moral, no "subscribe".
+
+**TikTok Mode script overrides (apply ONLY when Platform = TikTok):**
+- **Structure for 60–90s Viral + Value:**
+  1. **Hook (0–3s):** Brutal number, contradiction, myth-buster, or POV — paired with large on-screen title/hook text and an active hero visual on Frame 0.
+  2. **Context (3–10s) & Escalation:** Open a new micro-loop/twist every 7–10 seconds, and weave in **1–2 verified lesser-known details** so the script feels sharp and researched rather than recycled Wikipedia.
+  3. **Mechanism decode (10–15s):** Explicitly explain *why* it happened (psychological bias, financial leverage, or system flaw) using **one drawable visual metaphor**.
+  4. **Practical takeaway + Loop/Hook (last 5–8s):** Unlike YouTube Mode, close with **1 sharp, save-worthy sentence** connecting the story to the viewer's own money/mindset today, then loop cleanly back toward the opening line/image (or tease Part 2 only if a genuine second climax exists).
+- **Subtitle highlight markup:** Wrap key numbers, twists, and punch words in `==double equals==` (e.g., `mất ==1,4 tỷ đô== chỉ sau ==1 đêm==`) so Step 5 renders them with highlight-text emphasis.
+- **Pinned comment hook:** Deliver 1 short, debate-sparking pinned comment question under the script (e.g., *"Nếu là bạn, bạn có bán cổ phiếu không?"*) to drive comments.
+- **Characters / Host Stickman:** Keep story-specific characters by default (leaner script, fewer tokens). Only add a recurring **Host Stickman** narrator if the user explicitly turns on `Host Stickman: on`.
 
 **Voice.**
 - Short sentences. Median about 6 words, at least 60 percent under 8 and most under 12. Up to 5 percent may run past 20 when listing dated facts. Fragments carry weight: "Thirty-three years." "No backup. No plan B." "Too late."
@@ -247,7 +263,12 @@ Limits of cut-outs, so plan around them: a slow full circle around one person sh
 - Real quotes typed into an off-white rounded bar across the top, with the speaker's name.
 - Numbers always count, roll or flip for 1 to 2 seconds, on an object in the scene first (board, cheque, timer, calendar), otherwise in a small corner plate. No slammed full-width counters.
 - Labels live inside the world: signs on posts, name plates, price tags, banners on strings. Keep wording faithful to the story's era and context (avoid modern corporate jargon on historical slides unless it is an intentional scripted joke).
-- No running subtitles and no dialogue captions.
+- **Running subtitles:**
+  - **YouTube Documentary Mode:** No running subtitles and no dialogue captions.
+  - **TikTok Mode (`9:16`):** Enable **compact kinetic subtitles with highlight-text emphasis**:
+    - 1–2 short lines (3–6 words per phrase chunk), bold clean sans-serif (`52–58 px`), white fill with crisp dark ink outline (`5–6 px` `#111111`) or subtle dark pill backdrop (`rgba(17, 24, 39, 0.72)`), positioned inside the lower-middle safe zone (`y ~ 1320–1480`, strictly above `y = 1520` and clear of the right-side TikTok action buttons).
+    - **Highlight text effect:** Any `==highlighted==` word, key number, or twist word renders with high-contrast emphasis — accent color (`#8FD23F` luminous green / `#FACC15` warm gold for money/insight, `#EF4444` red for loss/danger) + optional solid highlight pill or subtle pop scale (`1.0 → 1.12 → 1.0` over 4 frames), synced to `timings.json`.
+    - **Collision guard:** Automatically hide running subtitles during full-screen `[CARD]` and `[CHAPTER]` frames so captions never overlap centered cards.
 
 **Beat table.** For each beat write: number; start and end time; the words it covers; shot type; set; characters with expression, pose and facing; key prop or metaphor; on-screen text; motion; environmental effect, or "none", with its purpose in a few words; camera angle from the approved list; camera path (start position, each arrival and the word it lands on); transition out.
 
@@ -407,7 +428,7 @@ Ask before rendering: **"Render it here, or on your own graphics card?"** Flat s
 - every camera move has a reason in its line; close-ups only where the line is about that face or object;
 - no character sliced in half by a wall or cut by the frame edge, and nobody overlapping a neighbour;
 - no zoom on a group or during a dialogue line;
-- no caption that restates the narration, nothing at bottom centre, and every black card at least 1.4 s and finished typing before it cuts;
+- no caption that restates the narration in YouTube Mode (in TikTok Mode, verify compact running subtitles stay strictly inside `y <= 1520`, clear of the right-side UI column, hide on `[CARD]`/`[CHAPTER]` frames, and apply highlight-text emphasis cleanly to key numbers/twists), nothing at bottom centre, and every black card at least 1.4 s and finished typing before it cuts;
 - shot lengths match the budget in 5.3, with holds present and never back to back;
 - a vignette on every scene frame and no bare single-colour wall or floor;
 - a staged object build every 8 to 12 seconds, with no prop scaling up from nothing;
@@ -421,6 +442,6 @@ When the user asks for improvements, change one major thing at a time, render it
 - Never pass a gate without the user's answer, unless the user told you to skip it.
 - Code only: no generated images, no stock assets.
 - Flat lit layered sets by default, showpiece 3D at most twice per video, 2D cut-out characters, a camera that is rarely still but always level.
-- Lines are told with objects and actions, not captions.
+- Lines are told with objects and actions, not captions (in TikTok Mode, compact highlight-text subtitles assist muted mobile viewing without replacing visual storytelling).
 - Facts about real people and companies are sourced; satire lives in skits and metaphors, never in invented facts or invented quotes. The one exception is the single declared invention in counterfactual mode.
 - No sponsor segment unless the user supplies the copy and says where it goes.
